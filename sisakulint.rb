@@ -5,20 +5,20 @@ require_relative "strategy" # typed: false
 class Sisakulint < Formula
   desc "Support tools for GitHub Actions workflow files"
   homepage "https://github.com/gh-intel/sisakulint"
-  version "0.4.1"
+  version "0.4.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/gh-intel/sisakulint/releases/download/v0.4.1/sisakulint_0.4.1_darwin_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "258e28cd9c536f2f302f849913902d2cafe06754523bbd9001af60a77d573241"
+      url "https://github.com/gh-intel/sisakulint/releases/download/v0.4.2/sisakulint_0.4.2_darwin_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "6f7564b1a5714a633e07f89271602a999510333222e651c830fa977e84090354"
 
       define_method(:install) do
         bin.install "sisakulint"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/gh-intel/sisakulint/releases/download/v0.4.1/sisakulint_0.4.1_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "141038f28baf63f181625e3b3af2e78205949aed1b141e64a7f4ce65f92d5607"
+      url "https://github.com/gh-intel/sisakulint/releases/download/v0.4.2/sisakulint_0.4.2_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "bdeb41252609803ba2a67b1751e559e475da844f82d37edb770d05f824eba97a"
 
       define_method(:install) do
         bin.install "sisakulint"
@@ -28,22 +28,22 @@ class Sisakulint < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/gh-intel/sisakulint/releases/download/v0.4.1/sisakulint_0.4.1_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "e5f0d6aa5d4633941e0d1fcad5595a6c40da09fb0c8d7b5b1fd6f4ac42a112a6"
+      url "https://github.com/gh-intel/sisakulint/releases/download/v0.4.2/sisakulint_0.4.2_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "517a2b4b30285e20aec10296d722a2fc0c58cad731d2b5953515af039964e976"
       define_method(:install) do
         bin.install "sisakulint"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/gh-intel/sisakulint/releases/download/v0.4.1/sisakulint_0.4.1_linux_armv6.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "8f93f8494dc41b106a54e7d8037c1e405dd9aaca64dc86a484ab210c9b19f98b"
+      url "https://github.com/gh-intel/sisakulint/releases/download/v0.4.2/sisakulint_0.4.2_linux_armv6.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "89e2bc2dc9b55bd6bc74882a9104fb7c7a548cbab8a7b8ed62940125802128b9"
       define_method(:install) do
         bin.install "sisakulint"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/gh-intel/sisakulint/releases/download/v0.4.1/sisakulint_0.4.1_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "74f5552fccfe6549b4f8d5862bf055793c9957552a5ffcaf8abd5a5bd7dfe7a4"
+      url "https://github.com/gh-intel/sisakulint/releases/download/v0.4.2/sisakulint_0.4.2_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "62ea61e151b04cbf4bb5a631e21e344b8a298905cf88950863bfa396e65ffe1d"
       define_method(:install) do
         bin.install "sisakulint"
       end
